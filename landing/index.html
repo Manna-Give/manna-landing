@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manna | Direct Peer-to-Peer Giving</title>
+  <meta name="description" content="A decentralized giving platform creating pathways of support through direct, dignified peer-to-peer giving.">
+  <meta name="keywords" content="giving, peer-to-peer, donation, direct support, NFC, debit card, charity, dignified giving">
+  <meta name="author" content="Manna">
+  <link rel="canonical" href="https://mannagive.org">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mannagive.org">
+  <meta property="og:title" content="Manna | Direct Peer-to-Peer Giving">
+  <meta property="og:description" content="A decentralized giving platform creating pathways of support through direct, dignified peer-to-peer giving.">
+  <meta property="og:site_name" content="Manna">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Manna | Direct Peer-to-Peer Giving">
+  <meta name="twitter:description" content="A decentralized giving platform creating pathways of support through direct, dignified peer-to-peer giving.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" id="header" data-testid="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo" data-testid="logo-link">
+        <img src="assets/logo-navy-transparent.png" alt="Manna" class="logo-img" data-testid="logo-img">
+      </a>
+      <nav class="main-nav" id="mainNav" data-testid="main-nav">
+        <a href="#why" class="nav-link" data-testid="nav-why">Why</a>
+        <a href="#how-it-works" class="nav-link" data-testid="nav-how">How It Works</a>
+        <a href="#join" class="nav-link" data-testid="nav-join">Join</a>
+        <a href="#faq" class="nav-link" data-testid="nav-faq">FAQ</a>
+      </nav>
+      <a href="#join" class="btn btn-primary header-cta" data-testid="header-cta">Join Waitlist</a>
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu" data-testid="mobile-menu-toggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero" data-testid="hero-section">
+      <!-- Narrative BG: pathway lines + connected nodes -->
+      <div class="narrative-bg hero-narrative" aria-hidden="true">
+        <svg class="narrative-svg narrative-pathways" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M-50 400 Q200 200 400 350 T800 300 T1250 400" stroke="var(--navy-light)" stroke-width="1.5" opacity="0.12" fill="none"/>
+          <path d="M-50 500 Q300 300 500 450 T900 350 T1250 500" stroke="var(--gold)" stroke-width="1" opacity="0.1" fill="none"/>
+          <path d="M-50 300 Q150 450 350 300 T750 400 T1250 350" stroke="var(--blue)" stroke-width="1" opacity="0.08" fill="none"/>
+          <circle cx="400" cy="350" r="4" fill="var(--navy-light)" opacity="0.15"/>
+          <circle cx="800" cy="300" r="3" fill="var(--gold)" opacity="0.12"/>
+          <circle cx="600" cy="380" r="5" fill="var(--blue)" opacity="0.1"/>
+          <circle cx="200" cy="280" r="3" fill="var(--navy-light)" opacity="0.1"/>
+          <circle cx="1000" cy="380" r="4" fill="var(--gold)" opacity="0.1"/>
+        </svg>
+        <svg class="narrative-svg narrative-rings" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="600" cy="400" r="280" stroke="var(--navy-light)" stroke-width="1" opacity="0.06" fill="none"/>
+          <circle cx="600" cy="400" r="350" stroke="var(--gold)" stroke-width="0.8" opacity="0.05" fill="none"/>
+          <circle cx="600" cy="400" r="200" stroke="var(--blue)" stroke-width="0.8" opacity="0.04" fill="none"/>
+        </svg>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-text" data-testid="hero-text">
+          <h1 class="hero-headline reveal">Direct Giving.<br>Dignified Support.</h1>
+          <p class="hero-sub reveal">Manna is a decentralized giving platform creating pathways of support through direct, dignified peer-to-peer giving.</p>
+          <div class="hero-ctas reveal">
+            <a href="#join" class="btn btn-primary btn-lg" data-interest="waitlist" data-testid="hero-cta-waitlist">Join the Waitlist</a>
+            <a href="#join" class="btn btn-outline btn-lg" data-interest="partner" data-testid="hero-cta-partner">Partner With Manna</a>
+          </div>
+          <div class="hero-pills reveal">
+            <a href="#join" class="pill" data-interest="early_access" data-testid="hero-pill-early">Early Access</a>
+            <a href="#join" class="pill" data-interest="investor" data-testid="hero-pill-investor">Investor Interest</a>
+          </div>
+        </div>
+        <div class="hero-phones reveal" data-testid="hero-phones">
+          <div class="phone-mockup phone-left">
+            <div class="phone-notch"></div>
+            <img src="assets/screenshots/img_8090.jpg" alt="Manna wallet dashboard" loading="eager" data-testid="hero-phone-1">
+          </div>
+          <div class="phone-mockup phone-right">
+            <div class="phone-notch"></div>
+            <img src="assets/screenshots/img_8100.jpg" alt="Manna give screen" loading="eager" data-testid="hero-phone-2">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROBLEM ========== -->
+    <section class="problem-section" id="why" data-testid="problem-section">
+      <div class="container">
+        <div class="problem-grid">
+          <div class="problem-text reveal">
+            <h2 class="section-headline">Compassion exists.<br>Barriers remain.</h2>
+            <p class="section-body">People want to help. The desire to support someone in need is instinctive and universal. But modern systems create friction&mdash;cashless behavior, fragmented aid networks, and institutional overhead slow the path from compassion to action.</p>
+            <p class="section-body">Those experiencing hardship need immediate, flexible support. Traditional aid often comes with delays, restrictions, and loss of dignity. The gap between wanting to help and actually helping grows wider every day.</p>
+            <p class="section-body accent-text">Manna bridges that gap. Direct giving. No gatekeepers. Instant support. Real dignity.</p>
+          </div>
+          <div class="problem-visual reveal">
+            <div class="problem-stats">
+              <div class="stat-card">
+                <span class="stat-number">80%</span>
+                <span class="stat-label">of unhoused individuals have digital access</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">$557B</span>
+                <span class="stat-label">social impact market waiting for innovation</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">0</span>
+                <span class="stat-label">seconds delay with direct peer-to-peer giving</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="how-section" id="how-it-works" data-testid="how-section">
+      <!-- Narrative BG: flow arcs -->
+      <div class="narrative-bg how-narrative" aria-hidden="true">
+        <svg class="narrative-svg" viewBox="0 0 1200 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M100 300 Q300 100 500 300 Q700 500 900 300 Q1100 100 1200 300" stroke="var(--gold)" stroke-width="1.5" opacity="0.08" fill="none"/>
+          <path d="M0 350 Q200 150 400 350 Q600 550 800 350 Q1000 150 1200 350" stroke="var(--navy-light)" stroke-width="1" opacity="0.06" fill="none"/>
+          <!-- Directional arrows -->
+          <path d="M250 220 L270 210 L260 230" stroke="var(--gold)" stroke-width="1" opacity="0.15" fill="none"/>
+          <path d="M650 220 L670 210 L660 230" stroke="var(--gold)" stroke-width="1" opacity="0.15" fill="none"/>
+          <path d="M1050 220 L1070 210 L1060 230" stroke="var(--gold)" stroke-width="1" opacity="0.15" fill="none"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <h2 class="section-headline text-center reveal">Simple pathways.<br>Immediate support.</h2>
+        <p class="section-sub text-center reveal">Four steps from compassion to action.</p>
+
+        <div class="steps-grid">
+          <div class="step-card reveal" data-testid="step-scan">
+            <div class="step-icon">
+              <i class="fa-solid fa-qrcode"></i>
+            </div>
+            <div class="step-number">01</div>
+            <h3 class="step-title">Scan</h3>
+            <p class="step-desc">Open Manna and scan a recipient's QR code or find them through our partner directory.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true">
+            <svg viewBox="0 0 80 4" fill="none"><path d="M0 2 H80" stroke="var(--gold)" stroke-width="2" stroke-dasharray="6 4"/></svg>
+          </div>
+          <div class="step-card reveal" data-testid="step-give">
+            <div class="step-icon">
+              <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+            <div class="step-number">02</div>
+            <h3 class="step-title">Give</h3>
+            <p class="step-desc">Choose an amount and give directly. Funds transfer instantly with no middlemen or delays.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true">
+            <svg viewBox="0 0 80 4" fill="none"><path d="M0 2 H80" stroke="var(--gold)" stroke-width="2" stroke-dasharray="6 4"/></svg>
+          </div>
+          <div class="step-card reveal" data-testid="step-use">
+            <div class="step-icon">
+              <i class="fa-solid fa-credit-card"></i>
+            </div>
+            <div class="step-number">03</div>
+            <h3 class="step-title">Use</h3>
+            <p class="step-desc">Recipients access funds instantly via NFC debit card, Apple Pay, or Google Pay. Spend anywhere.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true">
+            <svg viewBox="0 0 80 4" fill="none"><path d="M0 2 H80" stroke="var(--gold)" stroke-width="2" stroke-dasharray="6 4"/></svg>
+          </div>
+          <div class="step-card reveal" data-testid="step-impact">
+            <div class="step-icon">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <div class="step-number">04</div>
+            <h3 class="step-title">See Impact</h3>
+            <p class="step-desc">Track your giving with a transparent ledger. See real impact through spending categories and updates.</p>
+          </div>
+        </div>
+
+        <div class="how-phones reveal" data-testid="how-phones">
+          <div class="phone-mockup phone-sm">
+            <div class="phone-notch"></div>
+            <img src="assets/screenshots/img_8089.jpg" alt="Manna login" loading="lazy">
+          </div>
+          <div class="phone-mockup phone-sm phone-featured">
+            <div class="phone-notch"></div>
+            <img src="assets/screenshots/img_8100.jpg" alt="Manna give screen" loading="lazy">
+          </div>
+          <div class="phone-mockup phone-sm">
+            <div class="phone-notch"></div>
+            <img src="assets/screenshots/img_8090.jpg" alt="Manna dashboard" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY IT MATTERS ========== -->
+    <section class="values-section" id="values" data-testid="values-section">
+      <div class="container">
+        <h2 class="section-headline text-center reveal">Built for dignity, transparency,<br>and direct support.</h2>
+        <div class="values-grid">
+          <div class="value-card reveal" data-testid="value-direct">
+            <div class="value-icon"><i class="fa-solid fa-arrow-right-to-bracket"></i></div>
+            <h3>Direct</h3>
+            <p>Your gift goes straight to the person in need. No intermediaries. No overhead. No delays.</p>
+          </div>
+          <div class="value-card reveal" data-testid="value-dignified">
+            <div class="value-icon"><i class="fa-solid fa-shield-heart"></i></div>
+            <h3>Dignified</h3>
+            <p>Recipients choose how to use support. Real autonomy. Real respect. No prescriptive restrictions.</p>
+          </div>
+          <div class="value-card reveal" data-testid="value-transparent">
+            <div class="value-icon"><i class="fa-solid fa-eye"></i></div>
+            <h3>Transparent</h3>
+            <p>Every transaction is visible. Donors see impact. Recipients see their balance. Trust is built-in.</p>
+          </div>
+          <div class="value-card reveal" data-testid="value-immediate">
+            <div class="value-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3>Immediate</h3>
+            <p>Funds arrive instantly. No processing delays. No waiting periods. Support when it matters most.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FEATURES ========== -->
+    <section class="features-section" id="features" data-testid="features-section">
+      <!-- Narrative BG -->
+      <div class="narrative-bg features-narrative" aria-hidden="true">
+        <svg class="narrative-svg" viewBox="0 0 1200 1400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M-50 200 Q300 100 600 250 T1250 200" stroke="var(--navy-light)" stroke-width="1" opacity="0.06" fill="none"/>
+          <path d="M-50 700 Q400 600 700 750 T1250 700" stroke="var(--gold)" stroke-width="1" opacity="0.05" fill="none"/>
+          <path d="M-50 1100 Q250 1000 550 1150 T1250 1100" stroke="var(--blue)" stroke-width="0.8" opacity="0.04" fill="none"/>
+          <circle cx="300" cy="200" r="120" stroke="var(--navy-light)" stroke-width="0.8" opacity="0.04" fill="none"/>
+          <circle cx="900" cy="700" r="150" stroke="var(--gold)" stroke-width="0.8" opacity="0.04" fill="none"/>
+          <circle cx="400" cy="1100" r="100" stroke="var(--blue)" stroke-width="0.8" opacity="0.03" fill="none"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <!-- Feature 1 -->
+        <div class="feature-row reveal" data-testid="feature-1">
+          <div class="feature-visual">
+            <div class="phone-mockup">
+              <div class="phone-notch"></div>
+              <img src="assets/screenshots/img_8091.jpg" alt="Service providers directory" loading="lazy">
+            </div>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-headline">Support without gatekeepers.</h3>
+            <p>Manna connects donors directly with individuals through partner organizations&mdash;shelters, nonprofits, and social services. Browse the directory, find someone to support, and give with a tap.</p>
+            <ul class="feature-list">
+              <li><i class="fa-solid fa-check"></i> Partner-verified recipients</li>
+              <li><i class="fa-solid fa-check"></i> Browse by organization or location</li>
+              <li><i class="fa-solid fa-check"></i> Instant connection to real people</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-row feature-row-reverse reveal" data-testid="feature-2">
+          <div class="feature-visual">
+            <div class="phone-mockup">
+              <div class="phone-notch"></div>
+              <img src="assets/screenshots/img_8086.jpg" alt="Direct to recipient" loading="lazy">
+            </div>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-headline">Technology that keeps giving human.</h3>
+            <p>Behind every transaction is a moment of compassion. Manna's technology disappears into the background, making the connection between giver and receiver feel natural, immediate, and personal.</p>
+            <ul class="feature-list">
+              <li><i class="fa-solid fa-check"></i> QR code and NFC-enabled interactions</li>
+              <li><i class="fa-solid fa-check"></i> Simple, intuitive giving flow</li>
+              <li><i class="fa-solid fa-check"></i> Designed for dignity at every step</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-row reveal" data-testid="feature-3">
+          <div class="feature-visual">
+            <div class="phone-mockup">
+              <div class="phone-notch"></div>
+              <img src="assets/screenshots/img_8093.jpg" alt="Notifications and updates" loading="lazy">
+            </div>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-headline">A clearer path from compassion to action.</h3>
+            <p>Stay connected to your impact. Receive notifications, track transactions, and see how your support makes a difference&mdash;all within a transparent, accountable system.</p>
+            <ul class="feature-list">
+              <li><i class="fa-solid fa-check"></i> Real-time transaction history</li>
+              <li><i class="fa-solid fa-check"></i> Spending category insights</li>
+              <li><i class="fa-solid fa-check"></i> Transparent impact reporting</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SCREENSHOTS ========== -->
+    <section class="screenshots-section" id="screenshots" data-testid="screenshots-section">
+      <div class="container">
+        <h2 class="section-headline text-center reveal">See Manna in action.</h2>
+        <p class="section-sub text-center reveal">A glimpse inside the app experience.</p>
+      </div>
+      <div class="screenshots-track reveal" data-testid="screenshots-track">
+        <div class="screenshots-scroll">
+          <div class="screenshot-item"><img src="assets/screenshots/img_8086.jpg" alt="Manna onboarding" loading="lazy"></div>
+          <div class="screenshot-item"><img src="assets/screenshots/img_8087.jpg" alt="Transparent ledger" loading="lazy"></div>
+          <div class="screenshot-item"><img src="assets/screenshots/img_8088.jpg" alt="Recipient dignity" loading="lazy"></div>
+          <div class="screenshot-item"><img src="assets/screenshots/img_8090.jpg" alt="Wallet dashboard" loading="lazy"></div>
+          <div class="screenshot-item"><img src="assets/screenshots/img_8091.jpg" alt="Service providers" loading="lazy"></div>
+          <div class="screenshot-item"><img src="assets/screenshots/img_8092.jpg" alt="Provider directory" loading="lazy"></div>
+          <div class="screenshot-item"><img src="assets/screenshots/img_8094.jpg" alt="Role selection" loading="lazy"></div>
+          <div class="screenshot-item"><img src="assets/screenshots/img_8100.jpg" alt="Give screen" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="faq-section" id="faq" data-testid="faq-section">
+      <div class="container">
+        <h2 class="section-headline text-center reveal">Frequently asked questions.</h2>
+
+        <div class="faq-list">
+          <div class="faq-item reveal" data-testid="faq-1">
+            <button class="faq-question" aria-expanded="false" data-testid="faq-btn-1">
+              <span>What is Manna?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Manna is a decentralized giving platform that connects donors directly with recipients through peer-to-peer giving. Recipients receive instant access to funds via NFC-enabled debit cards, Apple Pay, or Google Pay&mdash;giving them the freedom to spend where and how they need.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-testid="faq-2">
+            <button class="faq-question" aria-expanded="false" data-testid="faq-btn-2">
+              <span>How does giving work?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Donors scan a recipient's QR code or select them from our partner directory, choose an amount, and give directly. Funds are available to the recipient immediately&mdash;no processing delays, no middlemen.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-testid="faq-3">
+            <button class="faq-question" aria-expanded="false" data-testid="faq-btn-3">
+              <span>How is support tracked?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Donors see real-time impact through transaction history. Recipients can view their balance and spending categories. All transactions are transparent and recorded, building trust between everyone involved.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-testid="faq-4">
+            <button class="faq-question" aria-expanded="false" data-testid="faq-btn-4">
+              <span>Who is Manna for?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Manna serves donors who want to give directly to individuals in need, and recipients enrolled through our partner organizations&mdash;shelters, nonprofits, and social services. Organizations and caseworkers also use Manna to support and manage their communities.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-testid="faq-5">
+            <button class="faq-question" aria-expanded="false" data-testid="faq-btn-5">
+              <span>How can partners get involved?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Organizations can join as Manna partners to enroll and support their clients. Fill out the partner interest form below and our team will reach out to discuss how we can work together.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-testid="faq-6">
+            <button class="faq-question" aria-expanded="false" data-testid="faq-btn-6">
+              <span>How do I join early?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Sign up for early access or join our waitlist below. We're rolling out in phases with partner organizations first, and early supporters will be among the first to experience Manna.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONVERSION / JOIN ========== -->
+    <section class="join-section" id="join" data-testid="join-section">
+      <!-- Narrative BG: soft support pathways -->
+      <div class="narrative-bg join-narrative" aria-hidden="true">
+        <svg class="narrative-svg" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M-50 350 Q300 200 600 350 T1250 350" stroke="var(--navy-light)" stroke-width="1" opacity="0.06" fill="none"/>
+          <path d="M-50 400 Q250 250 550 400 T1250 380" stroke="var(--gold)" stroke-width="1" opacity="0.05" fill="none"/>
+          <circle cx="300" cy="300" r="80" stroke="var(--navy-light)" stroke-width="0.5" opacity="0.04" fill="none"/>
+          <circle cx="900" cy="350" r="100" stroke="var(--gold)" stroke-width="0.5" opacity="0.03" fill="none"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <h2 class="section-headline text-center reveal">Join the Manna network.</h2>
+        <p class="section-sub text-center reveal">Choose how you want to be involved.</p>
+
+        <div class="interest-tabs reveal" data-testid="interest-tabs">
+          <button class="interest-tab active" data-type="waitlist" data-testid="tab-waitlist">
+            <i class="fa-solid fa-clock"></i>
+            <span>Join Waitlist</span>
+          </button>
+          <button class="interest-tab" data-type="early_access" data-testid="tab-early-access">
+            <i class="fa-solid fa-rocket"></i>
+            <span>Early Access</span>
+          </button>
+          <button class="interest-tab" data-type="investor" data-testid="tab-investor">
+            <i class="fa-solid fa-chart-pie"></i>
+            <span>Investor Interest</span>
+          </button>
+          <button class="interest-tab" data-type="partner" data-testid="tab-partner">
+            <i class="fa-solid fa-handshake"></i>
+            <span>Partner Contact</span>
+          </button>
+        </div>
+
+        <div class="form-wrapper reveal" data-testid="form-wrapper">
+          <form
+            name="manna-interest"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            action="/thank-you.html"
+            id="interestForm"
+            data-testid="interest-form"
+          >
+            <input type="hidden" name="form-name" value="manna-interest">
+            <input type="hidden" name="interest_type" id="interestType" value="waitlist">
+            <p class="honeypot" aria-hidden="true">
+              <label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+            </p>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="full_name">Full Name <span class="required">*</span></label>
+                <input type="text" id="full_name" name="full_name" required placeholder="Your full name" data-testid="input-name">
+              </div>
+              <div class="form-group">
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="you@example.com" data-testid="input-email">
+              </div>
+            </div>
+
+            <div class="form-group form-extended" id="orgField" data-testid="org-field">
+              <label for="organization">Organization</label>
+              <input type="text" id="organization" name="organization" placeholder="Your organization (if applicable)" data-testid="input-org">
+            </div>
+
+            <div class="form-group form-extended" id="msgField" data-testid="msg-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us more about your interest..." data-testid="input-message"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-submit" data-testid="form-submit">
+              <span id="submitText">Join the Waitlist</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" data-testid="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-white-transparent.png" alt="Manna" class="footer-logo" data-testid="footer-logo">
+        <p class="footer-tagline">Manna &mdash; Direct, dignified peer-to-peer giving.</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:hello@mannagive.org" data-testid="footer-email">hello@mannagive.org</a>
+        <a href="#" data-testid="footer-privacy">Privacy Policy</a>
+      </div>
+      <div class="footer-copy">
+        <p>&copy; 2026 Manna. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
